@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="MAYAP RDZ TECHNOLOGY. Soluciones tecnológicas, digitalización y automatización de negocios desde Yucatán, México.">
+
+  <title>MAYAP RDZ TECHNOLOGY | Tecnología sin límites</title>
+
+  <style>
+    :root {
+      --verde: #103D32;
+      --lima: #C1F578;
+      --blanco: #F5F7F5;
+      --grafito: #202824;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--blanco);
+      color: var(--grafito);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--verde);
+      color: white;
+      padding: 24px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .marca {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    .marca span {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 6px;
+      color: var(--lima);
+      margin-top: 6px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--lima);
+    }
+
+    .hero {
+      background: var(--verde);
+      color: white;
+      padding: 100px 7%;
+    }
+
+    .hero-contenido {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .etiqueta {
+      color: var(--lima);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 85px);
+      line-height: 1.1;
+      max-width: 850px;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 650px;
+      margin-bottom: 30px;
+      color: #e1ebe6;
+    }
+
+    .boton {
+      display: inline-block;
+      background: var(--lima);
+      color: var(--verde);
+      padding: 15px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .boton:hover {
+      background: #d7ffa3;
+    }
+
+    .seccion {
+      padding: 75px 7%;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    .seccion h2 {
+      color: var(--verde);
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .introduccion {
+      max-width: 800px;
+      margin-bottom: 35px;
+      color: #52615a;
+    }
+
+    .tarjetas {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit, minmax(230px, 1fr)
+      );
+      gap: 22px;
+    }
+
+    .tarjeta {
+      background: white;
+      border: 1px solid #dce5df;
+      border-radius: 14px;
+      padding: 30px;
+    }
+
+    .numero {
+      color: var(--verde);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .tarjeta h3 {
+      color: var(--verde);
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .tarjeta p {
+      color: #52615a;
+      font-size: 15px;
+    }
+
+    .producto {
+      background: var(--verde);
+      color: white;
+      padding: 55px 7%;
+      border-radius: 18px;
+    }
+
+    .producto h2 {
+      color: var(--lima);
+      font-size: 42px;
+    }
+
+    .producto p {
+      max-width: 800px;
+      margin-bottom: 20px;
+    }
+
+    .estado {
+      display: inline-block;
+      border: 1px solid var(--lima);
+      color: var(--lima);
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    .contacto {
+      background: white;
+      border-top: 1px solid #dce5df;
+      padding: 65px 7%;
+      text-align: center;
+    }
+
+    .contacto h2 {
+      color: var(--verde);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .contacto a {
+      color: var(--verde);
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      background: var(--verde);
+      color: white;
+      padding: 35px 7%;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin: 8px 0;
+    }
+
+    footer a {
+      color: var(--lima);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 22px 5%;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 5%;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .seccion {
+        padding: 45px 5%;
+      }
+
+      .seccion h2 {
+        font-size: 28px;
+      }
+
+      .producto {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="marca">
+      MAYAP RDZ
+      <span>TECHNOLOGY</span>
+    </div>
+
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#soluciones">Soluciones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+
+        <div class="etiqueta">
+          INNOVACIÓN · TECNOLOGÍA · AUTOMATIZACIÓN
+        </div>
+
+        <h1>Tecnología sin límites.</h1>
+
+        <p>
+          Transformamos negocios.
+          Conectamos comunidades.
+          Desarrollamos soluciones tecnológicas
+          desde Yucatán, México.
+        </p>
+
+        <a class="boton" href="#mayap-saas">
+          Conoce Mayap SaaS
+        </a>
+
+      </div>
+    </section>
+
+    <section class="seccion" id="nosotros">
+
+      <h2>Quiénes somos</h2>
+
+      <p class="introduccion">
+        MAYAP RDZ TECHNOLOGY es un proyecto
+        tecnológico mexicano enfocado en el
+        desarrollo de herramientas digitales
+        para facilitar la operación de negocios
+        y contribuir a su transformación digital.
+      </p>
+
+      <p>
+        Nuestra visión es acercar la tecnología,
+        la automatización y la inteligencia
+        artificial a negocios y comunidades.
+      </p>
+
+    </section>
+
+    <section class="seccion" id="soluciones">
+
+      <h2>Nuestras soluciones</h2>
+
+      <p class="introduccion">
+        Desarrollamos tecnología pensando
+        en las necesidades reales de los negocios.
+      </p>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta">
+          <div class="numero">01 / GESTIÓN</div>
+          <h3>Mayap SaaS</h3>
+          <p>
+            Plataforma en desarrollo para gestionar
+            pedidos, productos, clientes, cocina
+            y entregas desde un mismo sistema.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="numero">02 / INNOVACIÓN</div>
+          <h3>Inteligencia artificial</h3>
+          <p>
+            Desarrollo de herramientas para
+            automatizar la atención al cliente
+            y los procesos comerciales.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="numero">03 / DIGITALIZACIÓN</div>
+          <h3>Soluciones empresariales</h3>
+          <p>
+            Herramientas digitales orientadas
+            a mejorar la organización y el
+            control operativo de los negocios.
+          </p>
+        </article>
+
+        <article class="tarjeta">
+          <div class="numero">04 / IDENTIDAD</div>
+          <h3>Desde Yucatán</h3>
+          <p>
+            Tecnología con identidad local
+            y una visión de crecimiento
+            hacia nuevos mercados.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="seccion" id="mayap-saas">
+
+      <div class="producto">
+
+        <div class="estado">
+          EN DESARROLLO
+        </div>
+
+        <h2>Mayap SaaS</h2>
+
+        <p>
+          Una plataforma tecnológica diseñada
+          para centralizar la operación de
+          restaurantes y otros negocios.
+        </p>
+
+        <p>
+          Nuestro objetivo es conectar la gestión
+          de pedidos, clientes, productos,
+          entregas y canales de comunicación
+          mediante herramientas digitales.
+        </p>
+
+        <a class="boton" href="#contacto">
+          Solicitar información
+        </a>
+
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+
+      <h2>Conectemos</h2>
+
+      <p>Información, contacto y soporte.</p>
+
+      <p>
+        <a href="mailto:antonioalternativa1205@gmail.com">
+          antonioalternativa1205@gmail.com
+        </a>
+      </p>
+
+      <p>Yucatán, México.</p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <strong>MAYAP RDZ TECHNOLOGY</strong>
+
+    <p>Tecnología sin límites.</p>
+
+    <p>Desde Yucatán, hacia el futuro.</p>
+
+    <p>
+      &copy; 2026 MAYAP RDZ TECHNOLOGY.
+      Todos los derechos reservados.
+    </p>
+
+    <p>
+      <a href="#contacto">Contacto y soporte</a>
+    </p>
+
+  </footer>
+
+</body>
+</html>
