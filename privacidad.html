@@ -6,6 +6,13 @@
   <title>Aviso de privacidad | MAYAP RDZ TECHNOLOGY</title>
 
   <style>
+    :root {
+      --verde: #103D32;
+      --lima: #C1F578;
+      --blanco: #F5F7F5;
+      --grafito: #202824;
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -13,13 +20,13 @@
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: #F5F7F5;
-      color: #202824;
+      background: var(--blanco);
+      color: var(--grafito);
       line-height: 1.8;
     }
 
     header {
-      background: #103D32;
+      background: var(--verde);
       color: white;
       padding: 35px 7%;
     }
@@ -31,7 +38,7 @@
     }
 
     .submarca {
-      color: #C1F578;
+      color: var(--lima);
       font-size: 12px;
       letter-spacing: 5px;
     }
@@ -46,33 +53,59 @@
     }
 
     h1 {
-      color: #103D32;
+      color: var(--verde);
       font-size: 36px;
       line-height: 1.2;
     }
 
     h2 {
-      color: #103D32;
+      color: var(--verde);
       font-size: 23px;
       margin-top: 35px;
     }
 
     a {
-      color: #103D32;
+      color: var(--verde);
       overflow-wrap: anywhere;
     }
 
     .aviso {
-      background: #F5F7F5;
-      border-left: 4px solid #103D32;
+      background: var(--blanco);
+      border-left: 4px solid var(--verde);
       padding: 20px;
       border-radius: 6px;
     }
 
+    .tabla-contenedor {
+      overflow-x: auto;
+      margin: 25px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th {
+      background: var(--verde);
+      color: white;
+      text-align: left;
+      padding: 14px;
+    }
+
+    td {
+      padding: 14px;
+      border-bottom: 1px solid #DCE5DF;
+    }
+
+    tr:nth-child(even) {
+      background: var(--blanco);
+    }
+
     .boton {
       display: inline-block;
-      background: #C1F578;
-      color: #103D32;
+      background: var(--lima);
+      color: var(--verde);
       padding: 12px 24px;
       border-radius: 8px;
       text-decoration: none;
@@ -81,7 +114,7 @@
     }
 
     footer {
-      background: #103D32;
+      background: var(--verde);
       color: white;
       text-align: center;
       padding: 30px;
@@ -95,6 +128,15 @@
 
       h1 {
         font-size: 28px;
+      }
+
+      h2 {
+        font-size: 21px;
+      }
+
+      td, th {
+        padding: 10px;
+        font-size: 14px;
       }
     }
   </style>
@@ -113,8 +155,8 @@
   <h1>Aviso de privacidad integral</h1>
 
   <p><strong>Producto:</strong> Mayap SaaS</p>
-  <p><strong>Versión:</strong> 1.0</p>
-  <p><strong>Fecha de elaboración:</strong> 26 de diciembre de 2026.</p>
+  <p><strong>Versión:</strong> 1.1</p>
+  <p><strong>Última actualización:</strong> 26 de diciembre de 2026.</p>
 
   <div class="aviso">
     Mayap SaaS es una plataforma tecnológica
@@ -288,10 +330,22 @@
   </p>
 
   <ul>
-    <li>Supabase: infraestructura de datos y autenticación.</li>
-    <li>Meta: integración y comunicaciones de WhatsApp.</li>
-    <li>GitHub Pages: alojamiento del sitio informativo.</li>
-    <li>Gmail: comunicaciones de contacto y soporte.</li>
+    <li>
+      Supabase: infraestructura de datos
+      y autenticación.
+    </li>
+    <li>
+      Meta: integración y comunicaciones
+      de WhatsApp.
+    </li>
+    <li>
+      GitHub Pages: alojamiento
+      del sitio informativo.
+    </li>
+    <li>
+      Gmail: comunicaciones de contacto
+      y soporte.
+    </li>
   </ul>
 
   <p>
@@ -332,15 +386,78 @@
   <h2>10. Conservación de datos</h2>
 
   <p>
-    Los datos deberán conservarse únicamente
-    durante el tiempo necesario para cumplir
-    las finalidades correspondientes y las
-    obligaciones legales aplicables.
+    Los datos personales deberán conservarse
+    únicamente durante el tiempo necesario
+    para cumplir las finalidades autorizadas
+    y las obligaciones legales aplicables.
   </p>
 
   <p>
-    Cuando dejen de ser necesarios, deberán
-    eliminarse o bloquearse según corresponda.
+    Para la etapa de desarrollo y pruebas
+    de Mayap SaaS se han establecido los
+    siguientes plazos objetivo de conservación:
+  </p>
+
+  <div class="tabla-contenedor">
+    <table>
+      <thead>
+        <tr>
+          <th>Tipo de información</th>
+          <th>Plazo objetivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mensajes de WhatsApp de prueba</td>
+          <td>30 días</td>
+        </tr>
+        <tr>
+          <td>Pedidos de prueba</td>
+          <td>90 días</td>
+        </tr>
+        <tr>
+          <td>Datos de clientes de prueba</td>
+          <td>90 días</td>
+        </tr>
+        <tr>
+          <td>Registros técnicos de seguridad</td>
+          <td>30 días</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Estos plazos se aplicarán desde la generación
+    o recopilación de los datos correspondientes,
+    salvo que exista una obligación legal
+    que requiera conservarlos durante más tiempo.
+  </p>
+
+  <p>
+    Los mecanismos automáticos de eliminación
+    se encuentran pendientes de implementación.
+    Durante esta etapa, la revisión y eliminación
+    de datos deberá realizarse de forma manual.
+  </p>
+
+  <p>
+    Los plazos de conservación de registros
+    administrados directamente por proveedores
+    externos estarán sujetos a sus condiciones
+    y capacidades técnicas.
+  </p>
+
+  <p>
+    Antes de iniciar operaciones comerciales,
+    se definirán los plazos de conservación
+    aplicables a los datos de clientes reales.
+  </p>
+
+  <p>
+    Cuando los datos dejen de ser necesarios,
+    deberán eliminarse o bloquearse según
+    corresponda.
   </p>
 
   <h2>11. Derechos ARCO</h2>
@@ -350,10 +467,22 @@
   </p>
 
   <ul>
-    <li><strong>Acceso:</strong> conocer sus datos personales.</li>
-    <li><strong>Rectificación:</strong> corregir información incorrecta.</li>
-    <li><strong>Cancelación:</strong> solicitar la eliminación de datos.</li>
-    <li><strong>Oposición:</strong> solicitar el cese de determinados tratamientos.</li>
+    <li>
+      <strong>Acceso:</strong>
+      conocer sus datos personales.
+    </li>
+    <li>
+      <strong>Rectificación:</strong>
+      corregir información incorrecta.
+    </li>
+    <li>
+      <strong>Cancelación:</strong>
+      solicitar la cancelación de sus datos.
+    </li>
+    <li>
+      <strong>Oposición:</strong>
+      solicitar el cese de determinados tratamientos.
+    </li>
   </ul>
 
   <p>
@@ -391,10 +520,11 @@
 
   <p>
     La determinación se comunicará dentro de
-    un máximo de veinte días y, cuando proceda,
-    se ejecutará dentro de los quince días
-    siguientes a la respuesta, conforme a
-    los plazos y ampliaciones legales aplicables.
+    un máximo de veinte días hábiles y,
+    cuando proceda, se ejecutará dentro de
+    los quince días hábiles siguientes
+    a la respuesta, conforme a los plazos
+    y ampliaciones legales aplicables.
   </p>
 
   <h2>12. Eliminación de datos personales</h2>
